@@ -9,7 +9,7 @@ Inputs (R = the report folder):
   R/frag/*-sources.tsv   key <TAB> Publisher: Title <TAB> URL
   R/frag/*-glossary.json, *-timeline.json, *-faq.json, *-resources.json
   R/frag/*-breaks.json   {name, artist, year, player, what, used_by, count, paid, source_url}
-  R/frag/*-cases.json    {case, court, year, place, about, holding, effect, source_url}
+  R/frag/*-cases.json    {case, court, year, place, about, holding, effect, source_url[, source_url_2]}
   R/frag/*-machines.json {name, maker, year, price, bits, time, known_for, source_url}
   R/quiz.json, R/seo.json, R/gaps.json, R/corrections.json (optional)
 Outputs: hub, one page per section, /all/, /crate/, /docket/, /rack/, /glossary/, /sources/, /corrections/, 404,
@@ -182,7 +182,7 @@ def m_cases():
             places.append(r["place"])
     rows = "".join(
         f'<tr data-k="{E(r.get("place", ""))}" data-s="{E(" ".join(str(r.get(k, "")) for k in ("case", "about", "holding", "court")).lower())}"><td class="nm">{E(r.get("case", ""))}<br><span class="ex">{E(r.get("court", ""))}, {E(r.get("year", ""))}</span></td>'
-        f'<td>{E(r.get("about", ""))}</td><td>{E(r.get("holding", ""))}{srcu(r.get("source_url"))}</td><td>{E(r.get("effect", ""))}</td></tr>' for r in cases)
+        f'<td>{E(r.get("about", ""))}</td><td>{E(r.get("holding", ""))}{srcu(r.get("source_url"))}{srcu(r.get("source_url_2"))}</td><td>{E(r.get("effect", ""))}</td></tr>' for r in cases)
     return mod("The docket", f"{len(cases)} cases that set the rules", "General information, not legal advice.", _tbl("cs", ["Case", "The sample", "What the court said", "What changed"], rows, True, "Bridgeport, Biz Markie, Kraftwerk, de minimis...", "k", places), "cases")
 
 
@@ -470,8 +470,8 @@ def main():
         simple("/crate/", "The most sampled breaks, and who played them", f"{len(breaks)} drum breaks and sources that sampling is built on: who played them, what gets lifted, where you have heard them, and whether the players were paid.",
                m_breaks() + '<p>The stories behind them are in <a href="/breaks/">the breaks section</a>.</p>', ds("The most sampled breaks", "Drum breaks and other sources sampled again and again, each with a source.", "/crate/", "/breaks.json"))
     if True:
-        simple("/docket/", "Sampling lawsuits: the cases that set the rules", f"{len(cases)} court decisions on music sampling from the US, UK and EU: what was sampled, what the court said and what changed.",
-               m_cases() + '<p>What they add up to is in <a href="/law/">the law section</a>.</p>', ds("Sampling court cases", "Court decisions on music sampling, each with a source. General information, not legal advice.", "/docket/", "/cases.json"))
+        simple("/docket/", "Sampling lawsuits: the cases that set the rules", f"{len(cases)} court cases on music sampling from the US, UK and EU: what was sampled, what the court said and what changed.",
+               m_cases() + '<p>What they add up to is in <a href="/law/">the law section</a>.</p>', ds("Sampling court cases", "Court cases on music sampling, each with a source. General information, not legal advice.", "/docket/", "/cases.json"))
     if True:
         simple("/rack/", "Every classic sampler, by year", f"{len(machines)} samplers from the Fairlight to the SP-404: year, resolution, sample time, launch price and what each is known for.",
                m_machines() + '<p>How they work and who used them is in <a href="/machines/">the machines section</a>.</p>', ds("Classic samplers", "Hardware and software samplers with year, resolution, sample time and launch price, each with a source.", "/rack/", "/machines.json"))

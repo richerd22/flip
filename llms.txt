@@ -2,7 +2,7 @@
 
 > An independent, cited guide to music sampling: the Amen break and the other most-sampled records, the SP-1200 and the MPC, the lawsuits from Biz Markie to Kraftwerk, how sample clearance works and what it costs, and what AI changes.
 
-Independent cited field guide, 35,755 words, 380 sources, updated November 2026. Not affiliated with any artist, label, publisher, manufacturer or service. General information, not legal advice.
+Independent cited field guide, 35,873 words, 380 sources, updated December 2026. Not affiliated with any artist, label, publisher, manufacturer or service. General information, not legal advice.
 
 ## Sections
 - [What sampling is, and what it is not](https://flip.cold.fyi/what-sampling-is/): A sample is a piece of an existing recording placed inside a new one. Play the same part again with your own hands and it becomes an interpolation; re-record the whole song and it is a cover; rework the original recording and it is a remix. The distinctions sound fussy until money is involved, because each one calls on a different set of owners.
