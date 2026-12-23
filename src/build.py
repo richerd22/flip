@@ -262,6 +262,7 @@ for s in sections:
 lede_refs = set()
 lede_md = footnotes(re.sub(r"^#\s+.*\n", "", lede_md, count=1), lede_refs)
 lede_html = modules(mdhtml(lede_md))
+home_lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
 if missing:
     msg = "unknown footnote keys: " + ", ".join(sorted(missing))
     if STRICT:
@@ -436,7 +437,7 @@ def hub():
 <p class="dek">How sampling works: the breaks everyone uses, the machines, the lawsuits, and what it costs to clear one.</p>{stats}
 <div class="cta"><a class="primary" href="/{sections[0]['slug']}/">Start at pad 01</a><a href="/crate/">Dig the crate</a><a href="/docket/">Read the docket</a></div></div>
 <div class="hero-v">{machine()}</div></div></section>
-<section class="lede col">{lede_html}</section>
+<section class="lede col">{home_lede}</section>
 <section class="back">{tracklist()}</section>
 {ph}
 </main>"""
