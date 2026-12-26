@@ -1,0 +1,116 @@
+{
+ "name": "The Flip",
+ "titles": {
+  "machines": "Classic samplers explained: SP-1200, MPC, S950, SP-404",
+  "money": "Who gets paid when a song is sampled",
+  "history": "The history of sampling, from Jamaica to Daft Punk",
+  "ai": "AI, stems and sampling: what is legal now",
+  "next": "Sampling quiz, glossary and where to dig next",
+  "breaks": "The most sampled drum breaks: Amen, Funky Drummer, Apache",
+  "world": "Sampling around the world: drill, dembow, funk, K-pop",
+  "what-sampling-is": "What is sampling? Samples, loops, chops and interpolations",
+  "making-a-flip": "How to flip a sample: digging, chopping, pitching"
+ },
+ "noticed": [
+  [
+   "I know this song from another song",
+   "/breaks/#what-song-does-that-famous-song-sample"
+  ],
+  [
+   "That drum loop is in everything",
+   "/breaks/#what-is-the-amen-break"
+  ],
+  [
+   "The voice is sped up",
+   "/making-a-flip/#why-were-sped-up-vocals-everywhere"
+  ],
+  [
+   "Everyone says six seconds is fine",
+   "/law/#is-there-a-six-second-rule-for-samples"
+  ],
+  [
+   "The album vanished from streaming",
+   "/money/#why-was-de-la-soul-not-on-spotify"
+  ],
+  [
+   "They re-sang it",
+   "/clearing/#what-is-an-interpolation"
+  ],
+  [
+   "Sting gets paid for this?",
+   "/money/#how-much-does-sting-make-from-i-ll-be-missing-you"
+  ],
+  [
+   "The drums feel late on purpose",
+   "/making-a-flip/#did-j-dilla-really-turn-quantize-off"
+  ],
+  [
+   "The credits list 14 people",
+   "/money/#why-did-olivia-rodrigo-add-songwriters-to-sour"
+  ],
+  [
+   "An AI sang it",
+   "/ai/#what-happened-to-the-ai-drake-song"
+  ],
+  [
+   "Wooo! Yeah!",
+   "/breaks/#where-does-the-famous-shout-in-think-come-from"
+  ],
+  [
+   "The drummer never got paid",
+   "/breaks/#did-the-winstons-get-paid-for-the-amen-break"
+  ]
+ ],
+ "headings": {
+  "history": {
+   "what-were-the-collage-years": "What were sampling's collage years?",
+   "how-did-the-collage-years-end": "How did sampling's collage years end?"
+  },
+  "clearing": {
+   "what-do-the-owners-ask-for": "What do owners ask for to clear a sample?"
+  }
+ },
+ "also": {
+  "breaks": {
+   "where-does-the-famous-shout-in-think-come-from": "woo yeah lyn collins think",
+   "what-is-the-amen-break": "drum loop jungle dnb"
+  },
+  "making-a-flip": {
+   "why-were-sped-up-vocals-everywhere": "chipmunk high pitch voice kanye"
+  }
+ },
+ "nextdoor": {
+  "history": [
+   {
+    "at": "what-happened-at-1520-sedgwick-avenue",
+    "name": "The Tape",
+    "url": "https://tape.cold.fyi/mixtape/#where-did-hip-hop-mixtapes-start",
+    "text": "Where did hip-hop mixtapes start?"
+   }
+  ],
+  "breaks": [
+   {
+    "at": "where-does-the-fresh-scratch-sound-come-from",
+    "name": "The Groove",
+    "url": "https://groove.cold.fyi/dj/#who-invented-scratching-and-when",
+    "text": "Who invented scratching, and when?"
+   }
+  ],
+  "making-a-flip": [
+   {
+    "at": "what-is-library-music",
+    "name": "The Library",
+    "url": "https://library.cold.fyi/samples/#why-did-hip-hop-producers-start-sampling-library-music",
+    "text": "Why did hip-hop producers start sampling library music?"
+   }
+  ],
+  "clearing": [
+   {
+    "at": "how-much-does-it-cost-to-clear-a-sample",
+    "name": "The Split",
+    "url": "https://split.cold.fyi/deals/#what-is-a-split-sheet-and-why-does-every-co-writer-need-one",
+    "text": "What is a split sheet, and why does every co-writer need one?"
+   }
+  ]
+ }
+}
